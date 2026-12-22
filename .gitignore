@@ -1,0 +1,10 @@
+data/*.db
+
+# Python Environments
+.venv/
+.python-version
+
+# Python Cache
+__pycache__/
+.pyc
+*.py[cod]
