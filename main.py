@@ -18,8 +18,8 @@ logger = logging.getLogger("login")
 LOGIN_PAGE = """
 <h1>로그인</h1>
 <form method="post" action="/login">
-    <input name="username" palseholder="아이디">
-    <input name="password" type="password" plaseholder="비밀번호">
+    <input name="username" placeholder="아이디">
+    <input name="password" type="password" placeholder="비밀번호">
     <button>로그인</button>
 </form>
 """

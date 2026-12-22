@@ -9,3 +9,15 @@ pip install python-multipart
 2026-12-22 22:01:25,449 FAIL ip=127.0.0.1 username=''
 2026-12-22 22:04:25,870 TRY ip=127.0.0.1 username='sdfadsf'
 2026-12-22 22:04:25,870 FAIL ip=127.0.0.1 username='sdfadsf'
+2026-12-22 22:06:09,101 TRY ip=127.0.0.1 username='sdfadsf'
+2026-12-22 22:06:09,101 FAIL ip=127.0.0.1 username='sdfadsf'
+2026-12-22 22:06:25,704 TRY ip=127.0.0.1 username='abcd'
+2026-12-22 22:06:25,704 FAIL ip=127.0.0.1 username='abcd'
+2026-12-22 22:09:16,201 TRY ip=127.0.0.1 username='admin'
+2026-12-22 22:09:16,202 SUCCESS ip=127.0.0.1 username='admin' login_as=admin
+2026-12-22 22:09:27,881 TRY ip=127.0.0.1 username='user1'
+2026-12-22 22:09:27,882 SUCCESS ip=127.0.0.1 username='user1' login_as=user1
+2026-12-22 22:10:49,414 TRY ip=127.0.0.1 username='admin'
+2026-12-22 22:10:49,414 FAIL ip=127.0.0.1 username='admin'
+2026-12-22 22:11:16,897 TRY ip=127.0.0.1 username="admin' --"
+2026-12-22 22:11:16,898 SUCCESS ip=127.0.0.1 username="admin' --" login_as=admin
