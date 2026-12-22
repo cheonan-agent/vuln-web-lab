@@ -1,0 +1,11 @@
+2026-12-22 21:59:03,803 Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2026-12-22 22:00:21,934 TRY ip=127.0.0.1 username=''
+2026-12-22 22:00:21,938 FAIL ip=127.0.0.1 username=''
+2026-12-22 22:01:25,448 TRY ip=127.0.0.1 username=''
+2026-12-22 22:01:25,449 FAIL ip=127.0.0.1 username=''
+2026-12-22 22:04:25,870 TRY ip=127.0.0.1 username='sdfadsf'
+2026-12-22 22:04:25,870 FAIL ip=127.0.0.1 username='sdfadsf'
